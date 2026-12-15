@@ -77,8 +77,6 @@ RawLinearRegression/
 
 ## Status
 
-**Work in progress**
-
 This is a learning project. The focus is on understanding the mathematics and mechanics of linear regression from the ground up.
 
 ## Requirements
